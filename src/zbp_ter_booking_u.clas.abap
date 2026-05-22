@@ -1,0 +1,5 @@
+CLASS zbp_ter_booking_u DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zi_ter_travel_u.
+ENDCLASS.
+
+CLASS zbp_ter_booking_u IMPLEMENTATION.
+ENDCLASS.
