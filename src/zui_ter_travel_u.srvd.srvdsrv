@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service definition Unmngd. Travel'
+define service ZUI_TER_TRAVEL_U {
+  expose ZC_TER_TRAVEL_U;
+  expose ZC_TER_BOOKING_U as Booking;
+}

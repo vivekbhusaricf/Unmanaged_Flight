@@ -1,6 +1,8 @@
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @EndUserText.label: 'Unmngd Cons. view Booking'
 @Metadata.ignorePropagatedAnnotations: true
+@Metadata.allowExtensions: true
+
 define view entity ZC_TER_BOOKING_U
   as projection on ZI_TER_BOOKING_U
 
